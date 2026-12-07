@@ -11,7 +11,7 @@
     }
   });
   var bar=document.createElement('a');
-  bar.href=sv?'https://riikola.gumroad.com/l/Budgetmall/BELLA40':'https://riikola.gumroad.com/l/budgetplanner/BELLA40';
+  bar.href=sv?'https://nostalgicme.gumroad.com/l/Budgetmall':'https://nostalgicme.gumroad.com/l/budgetplanner';
   bar.rel='noopener';
   bar.textContent=sv?'🖤 Black Week: Bellas budgetmall −40 % med koden BELLA40 →':'🖤 Black Friday: Bella\'s Budget Planner −40% with code BELLA40 →';
   bar.style.cssText='display:block;background:#f5b544;color:#0f1420;text-align:center;font-weight:700;font-size:14px;padding:10px 12px;text-decoration:none';
